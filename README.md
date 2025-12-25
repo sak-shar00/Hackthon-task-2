@@ -332,7 +332,7 @@ For production deployment, consider:
    - Timeout handling
    - User-friendly error messages
 
-## 📞 Support
+
 
 For issues or questions about the implementation, refer to:
 
@@ -342,10 +342,4 @@ For issues or questions about the implementation, refer to:
 - [React Hook Form](https://react-hook-form.com)
 - [Zod Validation](https://zod.dev)
 
-## 📄 License
 
-This project is open source and available under the MIT License.
-
----
-
-**Built with ❤️ using React, Vite, and Tailwind CSS**
