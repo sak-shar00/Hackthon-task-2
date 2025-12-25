@@ -39,6 +39,16 @@ const Step3 = ({ onNext, onBack }) => {
       setIsLoadingPin(true);
       const pinDetails = await getPinDetails(pin);
       setIsLoadingPin(false);
+      
+      if (pinDetails) {
+        // Auto-populate state and city fields
+        setValue("state", pinDetails.state);
+        setValue("city", pinDetails.city);
+      } else {
+        // Clear state and city if invalid pincode
+        setValue("state", "");
+        setValue("city", "");
+      }
     }
   };
 
@@ -91,7 +101,7 @@ const Step3 = ({ onNext, onBack }) => {
           )}
           {pinCode && pinCode.length === 6 && !isLoadingPin && (
             <p className="text-green-600 text-xs mt-1">
-              State and City auto-filled from API
+              
             </p>
           )}
         </div>
